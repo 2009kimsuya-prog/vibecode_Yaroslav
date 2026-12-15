@@ -1,5 +1,5 @@
 export function calculateTotal(subtotal, deliveryMode, promoCode) {
-  const delivery = deliveryMode === 'delivery' && subtotal < 1500 ? 250 : 0;
+  const delivery = deliveryMode === 'delivery' && subtotal < 9000 ? 750 : 0;
   const discount = promoCode === 'SLAVNA' ? Math.round(subtotal * 0.1) : 0;
 
   return {

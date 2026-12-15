@@ -6,13 +6,13 @@ import { calculateTotal, validateCheckout } from '../src/checkout.js';
 
 test('cart adds, increments and removes items', () => {
   const cart = new Cart();
-  const burger = { id: 1, name: 'Бургер', price: 390 };
+  const burger = { id: 1, name: 'Бургер', price: 2490 };
 
   cart.add(burger);
   cart.add(burger);
 
   assert.equal(cart.count, 2);
-  assert.equal(cart.subtotal, 780);
+  assert.equal(cart.subtotal, 4980);
 
   cart.remove(1);
   assert.equal(cart.count, 1);
@@ -22,12 +22,12 @@ test('cart adds, increments and removes items', () => {
 });
 
 test('checkout applies delivery and promo discount', () => {
-  const result = calculateTotal(1000, 'delivery', 'SLAVNA');
+  const result = calculateTotal(5000, 'delivery', 'SLAVNA');
 
   assert.deepEqual(result, {
-    delivery: 250,
-    discount: 100,
-    total: 1150,
+    delivery: 750,
+    discount: 500,
+    total: 5250,
   });
 });
 

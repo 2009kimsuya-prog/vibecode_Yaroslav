@@ -67,7 +67,7 @@ app.innerHTML = `
             <span class="hero-food-emoji">🍔</span>
           </div>
           <div class="hero-label hero-label-bottom">
-            <span>390 ₽</span>
+            <span>2490 ₸</span>
             Сочный · Хрустящий · Твой
           </div>
           <span class="hero-sticker" aria-hidden="true">Сделано<br />с любовью</span>

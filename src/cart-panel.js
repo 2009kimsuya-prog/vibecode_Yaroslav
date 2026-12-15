@@ -53,7 +53,7 @@ export function initCartPanel({ cart, menuItems, onOrderComplete }) {
             <span class="cart-item-art" style="--item-color: ${item.accent}" aria-hidden="true">${item.emoji}</span>
             <div class="cart-item-copy">
               <h3>${item.name}</h3>
-              <span>${item.price} ₽</span>
+              <span>${item.price.toLocaleString('ru-RU')} ₸</span>
             </div>
             <div class="quantity-control" aria-label="Количество ${item.name}">
               <button type="button" data-remove="${item.id}" aria-label="Уменьшить количество">−</button>
@@ -119,10 +119,10 @@ export function initCartPanel({ cart, menuItems, onOrderComplete }) {
         <p class="promo-message" id="promo-message"></p>
 
         <div class="total-lines">
-          <div><span>Сумма заказа</span><strong>${cart.subtotal} ₽</strong></div>
-          <div><span>Доставка</span><strong>${totals.delivery ? `${totals.delivery} ₽` : 'Бесплатно'}</strong></div>
-          ${totals.discount ? `<div class="discount-line"><span>Скидка SLAVNA</span><strong>−${totals.discount} ₽</strong></div>` : ''}
-          <div class="grand-total"><span>К оплате</span><strong>${totals.total} ₽</strong></div>
+          <div><span>Сумма заказа</span><strong>${cart.subtotal.toLocaleString('ru-RU')} ₸</strong></div>
+          <div><span>Доставка</span><strong>${totals.delivery ? `${totals.delivery.toLocaleString('ru-RU')} ₸` : 'Бесплатно'}</strong></div>
+          ${totals.discount ? `<div class="discount-line"><span>Скидка SLAVNA</span><strong>−${totals.discount.toLocaleString('ru-RU')} ₸</strong></div>` : ''}
+          <div class="grand-total"><span>К оплате</span><strong>${totals.total.toLocaleString('ru-RU')} ₸</strong></div>
         </div>
         <button class="checkout-button" type="submit">
           Оформить заказ <span aria-hidden="true">→</span>

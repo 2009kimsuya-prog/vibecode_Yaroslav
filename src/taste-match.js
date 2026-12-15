@@ -113,7 +113,7 @@ export function initTasteMatch({ container, menuItems, onAdd }) {
         <h3>${item.name}</h3>
         <p>${item.description}</p>
         <div class="taste-result-footer">
-          <strong>${item.price} ₽</strong>
+          <strong>${item.price.toLocaleString('ru-RU')} ₸</strong>
           <button type="button" class="button button-primary" id="taste-add">
             Добавить в корзину <span aria-hidden="true">+</span>
           </button>

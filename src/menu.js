@@ -40,7 +40,7 @@ export function renderMenu(container, activeCategory, onAdd, onCategoryChange) {
                 </div>
                 <p>${item.description}</p>
                 <div class="card-footer">
-                  <strong>${item.price} ₽</strong>
+                  <strong>${item.price.toLocaleString('ru-RU')} ₸</strong>
                   <button class="add-button" data-add="${item.id}" aria-label="Добавить ${item.name} в корзину">
                     <span aria-hidden="true">+</span>
                   </button>
