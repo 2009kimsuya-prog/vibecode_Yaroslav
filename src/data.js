@@ -8,6 +8,7 @@ export const menuItems = [
     emoji: '🍔',
     accent: '#f3a712',
     badge: 'Хит',
+    weight: '380 г',
   },
   {
     id: 2,
@@ -17,6 +18,7 @@ export const menuItems = [
     price: 470,
     emoji: '🍔',
     accent: '#df6b36',
+    weight: '420 г',
   },
   {
     id: 3,
@@ -27,6 +29,7 @@ export const menuItems = [
     emoji: '🍗',
     accent: '#c77b30',
     badge: 'Новинка',
+    weight: '220 г',
   },
   {
     id: 4,
@@ -36,6 +39,7 @@ export const menuItems = [
     price: 180,
     emoji: '🍟',
     accent: '#f2b544',
+    weight: '180 г',
   },
   {
     id: 5,
@@ -45,6 +49,7 @@ export const menuItems = [
     price: 260,
     emoji: '🌭',
     accent: '#d95d39',
+    weight: '260 г',
   },
   {
     id: 6,
@@ -54,6 +59,7 @@ export const menuItems = [
     price: 310,
     emoji: '🌶️',
     accent: '#bd3f2d',
+    weight: '280 г',
   },
   {
     id: 7,
@@ -63,6 +69,7 @@ export const menuItems = [
     price: 210,
     emoji: '🥤',
     accent: '#b14f6a',
+    weight: '0.4 л',
   },
   {
     id: 8,
@@ -72,6 +79,7 @@ export const menuItems = [
     price: 220,
     emoji: '🍹',
     accent: '#5e9e75',
+    weight: '0.4 л',
   },
 ];
 
